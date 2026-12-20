@@ -6,6 +6,7 @@ from sqlalchemy.orm import Mapped, mapped_column
 
 from ragnar.infrastructure.database.base import Base
 
+
 class UserRole(StrEnum):
     CONSULTANT="consultant"
     STUDENT="student"

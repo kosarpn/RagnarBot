@@ -1,11 +1,14 @@
 from collections.abc import AsyncIterator
+
 from sqlalchemy.engine import URL
 from sqlalchemy.ext.asyncio import (
     AsyncSession,
     async_sessionmaker,
     create_async_engine,
 )
+
 from ragnar.core.config import get_settings
+
 settings = get_settings()
 database_url = URL.create(
     drivername="postgresql+asyncpg",
