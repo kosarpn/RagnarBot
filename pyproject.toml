@@ -36,3 +36,8 @@ src = ["src"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
