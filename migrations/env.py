@@ -4,13 +4,12 @@ from logging.config import fileConfig
 
 from alembic import context
 from sqlalchemy import pool
-from sqlalchemy.engine import Connection, URL
+from sqlalchemy.engine import URL, Connection
 from sqlalchemy.ext.asyncio import async_engine_from_config
 
 from ragnar.core.config import get_settings
-from ragnar.infrastructure.database.base import Base
 from ragnar.infrastructure.database import models  # noqa: F401
-
+from ragnar.infrastructure.database.base import Base
 
 config = context.config
 
